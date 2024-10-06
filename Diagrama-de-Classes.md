@@ -2,4 +2,5 @@
 
 ---
 
-![A drawio](https://github.com/user-attachments/assets/dd1c1ca0-7f90-4379-9b4e-29a9b409a75c)
+
+![diagrama_de_classes drawio](https://github.com/user-attachments/assets/582e321a-d6f6-465c-a7bc-e32311891e3a)
