@@ -22,5 +22,5 @@
 
 ![{7F3BC131-54C7-4B42-80B2-052BC302D20D}](https://github.com/user-attachments/assets/2b15f408-c256-448e-84b9-24811f14e4a7)
 
-
+(abrir a imagem para visualização)
 ---
