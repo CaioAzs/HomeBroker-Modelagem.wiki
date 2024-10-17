@@ -18,5 +18,6 @@
 
 <H1> Consulta de máxima, mínima, abertura e fechamento diárias </h1>
 
+![{EA2677CA-4B80-47F1-B6CD-57013C5B7830}](https://github.com/user-attachments/assets/de1ec50b-9fc0-4070-afe1-cab59f32c876)
 
 
